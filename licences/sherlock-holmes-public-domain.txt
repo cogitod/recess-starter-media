@@ -1,0 +1,5 @@
+The Adventures of Sherlock Holmes, by Arthur Conan Doyle (first published 1891-1892; the author died in 1930).
+Ebook: Standard Ebooks (standardebooks.org), released under CC0 1.0; the text is in the public domain. Unchanged.
+Audiobook: LibriVox (librivox.org), version 4, read by David Clarke; LibriVox recordings are in the public domain.
+Changes: the twelve chapter files joined into one .m4b with chapters, re-encoded to AAC for phones, and the
+Standard Ebooks cover added as its artwork.
